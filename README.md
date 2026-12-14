@@ -8,8 +8,6 @@ The estimator is intended for a retrospective consistency check. It has no valid
 
 Use the original authorised UTF-8 file named `Cut.csv` in its supplied row order. Keep it in a permitted directory outside the repository. The study reads the local file without changing it. The data are restricted to the coursework. Do not publish the source data, scenario link, row-level predictions, trained models or private paths.
 
-The top-level ignore file allows only this README, the dependency list, four Python files and the ignore file itself. Generated outputs remain local. Adding a new source file requires adding its name to the allowlist.
-
 ## Quick start
 
 Tested in a clean 64-bit Python 3.14.6 environment on Windows. Commands below use PowerShell 7. Replace the example input path with the location of your authorised copy. For other platforms, use the corresponding virtual environment interpreter.
